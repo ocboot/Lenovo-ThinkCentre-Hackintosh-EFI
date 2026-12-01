@@ -1,0 +1,78 @@
+{
+  "repo": "Lenovo-ThinkCentre-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Desktop",
+  "display_name": "Lenovo ThinkCentre",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Lenovo ThinkCentre (8 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "desktop",
+    "intel",
+    "lenovo",
+    "thinkcentre"
+  ],
+  "models": [
+    {
+      "rel": "台式机/Intel/Lenovo/ThinkCentre/ThinkCentre M700 M800 M900 M660 Tiny_NEC6",
+      "slug": "lenovo-m900-tiny-efi",
+      "title_en": "Lenovo M900 Tiny",
+      "folder": "Lenovo-M900-Tiny",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Lenovo/ThinkCentre/ThinkCentre K70 ",
+      "slug": "lenovo-thinkcentre-k70-efi",
+      "title_en": "Lenovo ThinkCentre K70",
+      "folder": "Lenovo-ThinkCentre-K70",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Lenovo/ThinkCentre/ThinkStation P320 Tiny_ThinkCentre M710q M910x_NEC7",
+      "slug": "lenovo-thinkcentre-m710q-m910x-p320-tiny-efi",
+      "title_en": "Lenovo ThinkCentre M710q M910x P320 Tiny",
+      "folder": "Lenovo-ThinkCentre-M710q-M910x-P320-Tiny",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Lenovo/ThinkCentre/ThinkCentre M720q M920q M920x_NEC8",
+      "slug": "lenovo-thinkcentre-m720q-m920q-m920x-nec8-efi",
+      "title_en": "Lenovo ThinkCentre M720q M920q M920x NEC8",
+      "folder": "Lenovo-ThinkCentre-M720q-M920q-M920x-NEC8",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Lenovo/ThinkCentre/ThinkCentre M8600t",
+      "slug": "lenovo-thinkcentre-m8600t-efi",
+      "title_en": "Lenovo ThinkCentre M8600t",
+      "folder": "Lenovo-ThinkCentre-M8600t",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Lenovo/ThinkCentre/ThinkCentre M90n",
+      "slug": "lenovo-thinkcentre-m90n-1-efi",
+      "title_en": "Lenovo ThinkCentre M90n-1",
+      "folder": "Lenovo-ThinkCentre-M90n-1",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Lenovo/ThinkCentre/ThinkCentre M920t",
+      "slug": "lenovo-thinkcentre-m920t-efi",
+      "title_en": "Lenovo ThinkCentre M920t",
+      "folder": "Lenovo-ThinkCentre-M920t",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Lenovo/ThinkCentre/ThinkCentre M930q_NEC10",
+      "slug": "lenovo-thinkcentre-m930q-nec10-efi",
+      "title_en": "Lenovo ThinkCentre M930q NEC10",
+      "folder": "Lenovo-ThinkCentre-M930q-NEC10",
+      "version": "1.0.8"
+    }
+  ]
+}

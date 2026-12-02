@@ -17,14 +17,14 @@
 
 ## Supported Models
 
-- **Lenovo M900 Tiny** — [EFI Download](https://github.com/ocboot/Lenovo-ThinkCentre-Hackintosh-EFI/releases/download/latest/Lenovo-M900-Tiny-EFI.7z) · [Details](https://ocboot.com/lenovo-m900-tiny-efi/)
-- **Lenovo ThinkCentre K70** — [EFI Download](https://github.com/ocboot/Lenovo-ThinkCentre-Hackintosh-EFI/releases/download/latest/Lenovo-ThinkCentre-K70-EFI.7z) · [Details](https://ocboot.com/lenovo-thinkcentre-k70-efi/)
-- **Lenovo ThinkCentre M710q M910x P320 Tiny** — [EFI Download](https://github.com/ocboot/Lenovo-ThinkCentre-Hackintosh-EFI/releases/download/latest/Lenovo-ThinkCentre-M710q-M910x-P320-Tiny-EFI.7z) · [Details](https://ocboot.com/lenovo-thinkcentre-m710q-m910x-p320-tiny-efi/)
-- **Lenovo ThinkCentre M720q M920q M920x NEC8** — [EFI Download](https://github.com/ocboot/Lenovo-ThinkCentre-Hackintosh-EFI/releases/download/latest/Lenovo-ThinkCentre-M720q-M920q-M920x-NEC8-EFI.7z) · [Details](https://ocboot.com/lenovo-thinkcentre-m720q-m920q-m920x-nec8-efi/)
-- **Lenovo ThinkCentre M8600t** — [EFI Download](https://github.com/ocboot/Lenovo-ThinkCentre-Hackintosh-EFI/releases/download/latest/Lenovo-ThinkCentre-M8600t-EFI.7z) · [Details](https://ocboot.com/lenovo-thinkcentre-m8600t-efi/)
-- **Lenovo ThinkCentre M90n-1** — [EFI Download](https://github.com/ocboot/Lenovo-ThinkCentre-Hackintosh-EFI/releases/download/latest/Lenovo-ThinkCentre-M90n-1-EFI.7z) · [Details](https://ocboot.com/lenovo-thinkcentre-m90n-1-efi/)
-- **Lenovo ThinkCentre M920t** — [EFI Download](https://github.com/ocboot/Lenovo-ThinkCentre-Hackintosh-EFI/releases/download/latest/Lenovo-ThinkCentre-M920t-EFI.7z) · [Details](https://ocboot.com/lenovo-thinkcentre-m920t-efi/)
-- **Lenovo ThinkCentre M930q NEC10** — [EFI Download](https://github.com/ocboot/Lenovo-ThinkCentre-Hackintosh-EFI/releases/download/latest/Lenovo-ThinkCentre-M930q-NEC10-EFI.7z) · [Details](https://ocboot.com/lenovo-thinkcentre-m930q-nec10-efi/)
+- **Lenovo M900 Tiny** — [EFI Download](https://github.com/ocboot/Lenovo-ThinkCentre-Hackintosh-EFI/releases/download/latest/Lenovo-M900-Tiny-EFI.7z) · [Details](https://ocboot.com/lenovo-m900-tiny-hackintosh-efi/)
+- **Lenovo ThinkCentre K70** — [EFI Download](https://github.com/ocboot/Lenovo-ThinkCentre-Hackintosh-EFI/releases/download/latest/Lenovo-ThinkCentre-K70-EFI.7z) · [Details](https://ocboot.com/lenovo-thinkcentre-k70-hackintosh-efi/)
+- **Lenovo ThinkCentre M710q M910x P320 Tiny** — [EFI Download](https://github.com/ocboot/Lenovo-ThinkCentre-Hackintosh-EFI/releases/download/latest/Lenovo-ThinkCentre-M710q-M910x-P320-Tiny-EFI.7z) · [Details](https://ocboot.com/lenovo-thinkcentre-m710q-m910x-p320-tiny-hackintosh-efi/)
+- **Lenovo ThinkCentre M720q M920q M920x NEC8** — [EFI Download](https://github.com/ocboot/Lenovo-ThinkCentre-Hackintosh-EFI/releases/download/latest/Lenovo-ThinkCentre-M720q-M920q-M920x-NEC8-EFI.7z) · [Details](https://ocboot.com/lenovo-thinkcentre-m720q-m920q-m920x-nec8-hackintosh-efi/)
+- **Lenovo ThinkCentre M8600t** — [EFI Download](https://github.com/ocboot/Lenovo-ThinkCentre-Hackintosh-EFI/releases/download/latest/Lenovo-ThinkCentre-M8600t-EFI.7z) · [Details](https://ocboot.com/lenovo-thinkcentre-m8600t-hackintosh-efi/)
+- **Lenovo ThinkCentre M90n-1** — [EFI Download](https://github.com/ocboot/Lenovo-ThinkCentre-Hackintosh-EFI/releases/download/latest/Lenovo-ThinkCentre-M90n-1-EFI.7z) · [Details](https://ocboot.com/lenovo-thinkcentre-m90n-1-hackintosh-efi/)
+- **Lenovo ThinkCentre M920t** — [EFI Download](https://github.com/ocboot/Lenovo-ThinkCentre-Hackintosh-EFI/releases/download/latest/Lenovo-ThinkCentre-M920t-EFI.7z) · [Details](https://ocboot.com/lenovo-thinkcentre-m920t-hackintosh-efi/)
+- **Lenovo ThinkCentre M930q NEC10** — [EFI Download](https://github.com/ocboot/Lenovo-ThinkCentre-Hackintosh-EFI/releases/download/latest/Lenovo-ThinkCentre-M930q-NEC10-EFI.7z) · [Details](https://ocboot.com/lenovo-thinkcentre-m930q-nec10-hackintosh-efi/)
 
 ## Installation Guide
 
